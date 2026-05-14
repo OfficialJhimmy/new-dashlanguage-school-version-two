@@ -1,0 +1,42 @@
+export const SpanishTableData = [
+  {
+    id: 1,
+    course_level: "A1",
+    course_fees: "120,000",
+    duration: "7 Weeks",
+    weekend_fees: "120,000",
+    weekend_duration: "8 weeks",
+  },
+  {
+    id: 2,
+    course_level: "A2",
+    course_fees: "140,000",
+    duration: "7 Weeks",
+    weekend_fees: "140,000",
+    weekend_duration: "8 weeks",
+  },
+  {
+    id: 3,
+    course_level: "B1",
+    course_fees: "160,000",
+    duration: "7 Weeks",
+    weekend_fees: "160,000",
+    weekend_duration: "8 weeks",
+  },
+  {
+    id: 4,
+    course_level: "B2",
+    course_fees: "180,000",
+    duration: "7 Weeks",
+    weekend_fees: "180,000",
+    weekend_duration: "8 weeks",
+  },
+  {
+    id: 5,
+    course_level: "C1",
+    course_fees: "200,000",
+    duration: "7 Weeks",
+    weekend_fees: "200,000",
+    weekend_duration: "8 weeks",
+  },
+];

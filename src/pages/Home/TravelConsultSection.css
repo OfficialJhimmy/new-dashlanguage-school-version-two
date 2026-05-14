@@ -1,0 +1,307 @@
+/* ─── Section wrapper ───────────────────────────────────────────── */
+.dls-travel-section {
+  width: 100%;
+  background: linear-gradient(135deg, #060620 0%, #0D1B6E 60%, #0D7EFF 100%);
+  padding: 80px 24px;
+  box-sizing: border-box;
+}
+
+/* ─── Inner layout — two columns ───────────────────────────────── */
+.dls-travel-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+/* ─── Left — text column ────────────────────────────────────────── */
+.dls-travel-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.dls-travel-heading {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+
+.dls-travel-heading-accent {
+  color: #60a5fa;
+}
+
+.dls-travel-body {
+  font-size: 16px;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0 0 32px;
+}
+
+.dls-travel-body strong {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+}
+
+/* ─── Feature list ──────────────────────────────────────────────── */
+.dls-travel-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dls-travel-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.dls-travel-feature-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+}
+
+.dls-travel-feature-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 2px;
+}
+
+.dls-travel-feature-desc {
+  display: block;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.55);
+  line-height: 1.5;
+}
+
+/* ─── CTA button ────────────────────────────────────────────────── */
+.dls-travel-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 100px;
+  background: #0D7EFF;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 24px rgba(13, 126, 255, 0.45);
+  margin-bottom: 14px;
+}
+
+.dls-travel-cta:hover {
+  background: #0055cc;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(13, 126, 255, 0.55);
+}
+
+.dls-travel-cta-arrow {
+  transition: transform 0.2s ease;
+}
+
+.dls-travel-cta:hover .dls-travel-cta-arrow {
+  transform: translateX(3px);
+}
+
+.dls-travel-note {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.4);
+  margin: 0;
+}
+
+/* ─── Right — visual card ───────────────────────────────────────── */
+.dls-travel-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.dls-travel-visual-card {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  padding: 32px;
+  backdrop-filter: blur(12px);
+}
+
+.dls-travel-visual-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.45);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 20px;
+}
+
+/* ─── Flag grid ─────────────────────────────────────────────────── */
+.dls-travel-flags {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.dls-travel-flag-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.dls-travel-flag-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.dls-travel-flag-emoji {
+  font-size: 18px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.dls-travel-flag-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dls-travel-flag-more {
+  background: rgba(13, 126, 255, 0.15);
+  border-color: rgba(13, 126, 255, 0.3);
+}
+
+.dls-travel-flag-more .dls-travel-flag-name {
+  color: #60a5fa;
+}
+
+/* ─── Stats strip ───────────────────────────────────────────────── */
+.dls-travel-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dls-travel-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+}
+
+.dls-travel-stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.dls-travel-stat-label {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* ─── Responsive ────────────────────────────────────────────────── */
+
+/* Tablet — stack to single column at 768px */
+@media (max-width: 768px) {
+  .dls-travel-section {
+    padding: 60px 20px;
+  }
+
+  .dls-travel-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .dls-travel-heading {
+    font-size: clamp(1.4rem, 5vw, 2rem);
+  }
+
+  /* Card comes below text on mobile */
+  .dls-travel-visual {
+    order: 1;
+  }
+
+  .dls-travel-content {
+    order: 2;
+  }
+
+  .dls-travel-flags {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Small mobile */
+@media (max-width: 420px) {
+  .dls-travel-section {
+    padding: 48px 16px;
+  }
+
+  .dls-travel-visual-card {
+    padding: 24px 20px;
+  }
+
+  .dls-travel-flags {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .dls-travel-flag-item {
+    padding: 7px 10px;
+  }
+
+  .dls-travel-flag-name {
+    font-size: 12px;
+  }
+
+  .dls-travel-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .dls-travel-stat-value {
+    font-size: 18px;
+  }
+
+  .dls-travel-cta {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 20px;
+  }
+}

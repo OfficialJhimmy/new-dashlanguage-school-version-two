@@ -1,0 +1,101 @@
+.spanishnews__container {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin: 0 auto;
+}
+
+.spanishnews__heading h2 {
+  text-align: center;
+  line-height: 40px;
+  margin-top: 20px;
+}
+
+.spanishnews--text img {
+  margin: 50px 0;
+  width: 90%;
+}
+
+.spanishnews--images {
+  margin: 100px 0;
+}
+
+.spanishnews--images img {
+  width: 80%;
+}
+
+/* CHAT AI STYLING */
+.chatai__container {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.chatai__picture {
+  width: 38%;
+  border-radius: 10px;
+}
+
+.chatai__content {
+  width: 50%;
+  padding-right: 20px;
+}
+
+.chatai__content h2 {
+  font-size: 45px;
+}
+
+.chatai__content p {
+  font-size: 18px;
+  line-height: 28px;
+  margin-bottom: 30px;
+}
+
+.chatai__button {
+  background: #258f67;
+  padding: 15px 17px;
+  color: #fff;
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 680px) {
+  .spanishnews__container {
+    width: 100%;
+  }
+
+  .spanishnews__heading h2 {
+    line-height: 35px;
+    font-size: 20px;
+    text-align: left;
+  }
+
+  /* CHAT AI STYLING */
+  .chatai__container {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  .chatai__picture {
+    width: 100%;
+  }
+
+  .chatai__content {
+    width: 100%;
+    padding-right: 0;
+  }
+
+  .chatai__content h2 {
+    font-size: 24px;
+  }
+
+  .chatai__content p {
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 20px;
+  }
+}
